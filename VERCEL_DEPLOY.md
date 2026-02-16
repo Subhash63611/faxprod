@@ -11,7 +11,6 @@ git commit -m "Initial commit"
 git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
 git push -u origin main
 ```
-
 ## 2. Import the project in Vercel
 
 1. Go to [vercel.com](https://vercel.com) and sign in (GitHub/GitLab/Bitbucket).
