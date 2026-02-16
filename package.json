@@ -1,0 +1,43 @@
+{
+  "name": "fax-automation",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.490.0",
+    "@aws-sdk/s3-request-presigner": "^3.490.0",
+    "@azure/ai-form-recognizer": "^5.1.0",
+    "@azure/openai": "^2.0.0",
+    "@ringcentral/sdk": "^5.0.6",
+    "@supabase/supabase-js": "^2.39.3",
+    "canvas": "^3.2.1",
+    "date-fns": "^3.6.0",
+    "firebase": "^10.12.2",
+    "jsonwebtoken": "^9.0.3",
+    "next": "^14.2.18",
+    "openai": "^6.16.0",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^2.4.5",
+    "pdf2pic": "^3.2.0",
+    "pdfjs-dist": "^5.4.530",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sharp": "^0.34.5",
+    "tesseract.js": "^7.0.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.5",
+    "typescript": "^5.5.3"
+  }
+}
